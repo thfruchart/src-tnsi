@@ -4,8 +4,8 @@
 * [COURS](COURS_Piles_Files.ipynb)
 
 ### Activités
-* [Activité 1](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act1.ipynb) => [](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act1_CORR.ipynb)
-* [Activité 2](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act2.ipynb)  => [](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act2_CORR.ipynb)
+* [Activité 1](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act1.ipynb) => [CORR](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act1_CORR.ipynb)
+* [Activité 2](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act2.ipynb)  => [CORR](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act2_CORR.ipynb)
 
 
 
