@@ -4,14 +4,14 @@
 * [COURS](COURS_Piles_Files.ipynb)
 
 ### Activités
-* [Activité 1](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act1.ipynb) => [CORR](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act1_CORR.ipynb)
-* [Activité 2](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act2.ipynb)  => [CORR](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act2_CORR.ipynb)
+* [Activité 1](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act1.ipynb) => [](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act1_CORR.ipynb)
+* [Activité 2](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act2.ipynb)  => [](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/Act2_CORR.ipynb)
 
 
 
 ### Exercices
 * [Exercices papier](EXERCICES-Piles-Files.pdf)
-* [Exercices Python](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/EXOS_Pile_File.ipynb) => [](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/EXO_PF_CORR.ipynb)
+* [Exercices Python](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/EXOS_Pile_File.ipynb) => [](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/EXOS_Pile_File.ipynb)
 * [Exercices pratique...](https://pratique.forge.apps.education.fr/algo/40-lineaire/10-pile/05-classe/) en particulier :
   * [renverser le haut d'une pile](https://pratique.forge.apps.education.fr/algo/40-lineaire/10-pile/08-renverse_haut/)
   * [filtre sur une pile](https://pratique.forge.apps.education.fr/algo/40-lineaire/10-pile/90-filtre_pile/)
