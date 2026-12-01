@@ -12,8 +12,8 @@
 ### Exercices
 * [Exercices papier](EXERCICES-Piles-Files.pdf)
 * [Exercices Python](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/EXOS_Pile_File.ipynb)
-   *  => [](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/EXO3_Pile_CORR.ipynb)
-   *  => [](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/EXO4_File_CORR.ipynb)
+   * EXO3 => [](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/EXO3_Pile_CORR.ipynb)
+   * EXO4 => [](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/main/06/EXO4_File_CORR.ipynb)
 * [Exercices pratique...](https://pratique.forge.apps.education.fr/algo/40-lineaire/10-pile/05-classe/) en particulier :
   * [renverser le haut d'une pile](https://pratique.forge.apps.education.fr/algo/40-lineaire/10-pile/08-renverse_haut/)
   * [filtre sur une pile](https://pratique.forge.apps.education.fr/algo/40-lineaire/10-pile/90-filtre_pile/)
