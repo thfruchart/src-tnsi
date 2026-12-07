@@ -4,5 +4,5 @@
 
 ### Exercice de type BAC
 * [sujetA](https://github.com/thfruchart/src-tnsi/blob/main/05/BAC2021-SujetA.pdf)
-* [sujetB](BAC2021-SujetB.pdf)
+* [sujetB](https://raw.githubusercontent.com/thfruchart/src-tnsi/refs/heads/main/05/BAC2021-SujetB.pdf)
 * [sujetC](BAC2021-SujetC.pdf)
